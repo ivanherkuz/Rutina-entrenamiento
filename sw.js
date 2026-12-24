@@ -1,5 +1,5 @@
 // Guarda la app en el móvil para abrirla sin conexión. build-claude.mjs rellena VERSION y FILES.
-const VERSION = '175fa9054d45';
+const VERSION = 'e8a8101e098b';
 const FILES = [
   "./",
   "./icon-180.png",
